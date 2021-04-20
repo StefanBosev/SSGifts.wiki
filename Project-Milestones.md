@@ -18,11 +18,11 @@
     * Rating table 
     * Button for rating
 
-## Third Milestone:
-  1. Bug testing
-  2. Adding optional functionalities
-  3. Refining design
+## Third Milestone
+  * Bug testing
+  * Adding optional functionalities
+  * Refining design
 
-## Optional functionalities:
-1. Registration with FB/Google
-2. Sending advertising/reminding emails to users
+## Optional functionalities
+  * Registration with FB/Google
+  * Sending advertising/reminding emails to users

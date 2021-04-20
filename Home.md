@@ -2,4 +2,10 @@ Welcome to the SSGifts wiki!
 
 ## What is SSGifts?
 
-In a world that people have the capacity to communicate with each other at the other end of the world, many of us are afraid to meet online because of the risks about your privacy and safety. We at SSGifts hope that our website helps people be more open minded and provides tools, that let you keep your social life running in the safest way possible.
+SSGifts is a website that helps people stay socially active in critical times (like in global pandemic) by making them get to know eachother.
+
+## Purpouse
+
+Our goal is to make online dating/meeting safe and fun for everyone.
+
+## How does it work?

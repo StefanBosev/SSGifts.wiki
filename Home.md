@@ -3,6 +3,7 @@ Welcome to the SSGifts wiki!
 ## Pages
 * [Home](https://github.com/StefanBosev/SSGifts/wiki)
 * [Building the project](https://github.com/StefanBosev/SSGifts/wiki/Downloading-and-building-the-project)
+* [Documentation](https://github.com/StefanBosev/SSGifts/wiki/Documentation)
 * [Detailed project description](https://github.com/StefanBosev/SSGifts/wiki/Detailed-project-description)
 * [Project milestones](https://github.com/StefanBosev/SSGifts/wiki/Project-Milestones)
 * [Used technologies and requirements](https://github.com/StefanBosev/SSGifts/wiki/Used-technologies-and-requirements)

@@ -4,6 +4,7 @@ Welcome to the SSGifts wiki!
 * [Home](https://github.com/StefanBosev/SSGifts/wiki)
 * [Building the project](https://github.com/StefanBosev/SSGifts/wiki/Building-the-project)
 * [Detailed project description](https://github.com/StefanBosev/SSGifts/wiki/Detailed-project-description)
+* [Project milestones](https://github.com/StefanBosev/SSGifts/wiki/Project-Milestones)
 * [Information about the devs](https://github.com/StefanBosev/SSGifts/wiki/Information-about-the-devs)
 
 ## What is SSGifts?

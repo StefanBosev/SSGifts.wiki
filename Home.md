@@ -2,7 +2,7 @@ Welcome to the SSGifts wiki!
 
 ## Pages
 * [Building the project](https://github.com/StefanBosev/SSGifts/wiki/Building-the-project)
-* 
+* [Detailed project description](https://github.com/StefanBosev/SSGifts/wiki/Detailed-project-description)
 
 ## What is SSGifts?
 

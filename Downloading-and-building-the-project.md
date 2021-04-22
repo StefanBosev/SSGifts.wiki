@@ -12,4 +12,4 @@
 3. Execute: source venv/bin/activate
 4. Execute: pip -r requirements.txt
 
-**Disclaimer:** __If for some reason step 4 is not executing properly, you can manually install the requirements from the requirements section in the wiki__
+**Disclaimer:** __If for some reason step 4 is not executing properly, you can manually install the requirements from the "Used technologies and requirements" section in the wiki__

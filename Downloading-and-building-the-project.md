@@ -11,4 +11,4 @@
 2. Execute: python3 -m venv /path/to/new/virtual/environment
 3. Execute: source venv/bin/activate
 4. Execute: pip -r requirements.txt
-> **Disclaimer:** If for some reason step 4 is not executing properly, you can manually install the requirements from the requirements section in the wiki
+**Disclaimer:** __If for some reason step 4 is not executing properly, you can manually install the requirements from the requirements section in the wiki__
